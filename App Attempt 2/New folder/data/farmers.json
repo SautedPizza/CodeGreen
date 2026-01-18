@@ -1,0 +1,19 @@
+{
+  "123456789012": {
+    "id": "TN-FARMER-1767604581384",
+    "name": "A",
+    "aadhaar": "123456789012",
+    "mobile": "9876543210",
+    "email": "1@gmail.com",
+    "address": "",
+    "district": "Chennai",
+    "landSize": 1.5,
+    "farmerType": "Marginal",
+    "crops": [],
+    "landOwnership": "Owned",
+    "hasIrrigation": false,
+    "hasElectricity": false,
+    "registeredAt": "2026-01-05T09:16:21.385Z",
+    "updatedAt": "2026-01-05T09:16:21.385Z"
+  }
+}

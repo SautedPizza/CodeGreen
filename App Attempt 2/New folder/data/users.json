@@ -1,0 +1,43 @@
+{
+  "farmer@demo.com-farmer": {
+    "email": "farmer@demo.com",
+    "password": "$2b$10$8Aj4T/nUTZ8fwdaPVoBYPu5S7e1Pin2EGM8EWiRmnyRlcumEn839i",
+    "userType": "farmer",
+    "name": "Demo Farmer",
+    "mobile": "9876543210",
+    "aadhaar": "123456789012",
+    "district": "Coimbatore",
+    "landSize": 2.5,
+    "farmerType": "Small"
+  },
+  "retailer@demo.com-retailer": {
+    "email": "retailer@demo.com",
+    "password": "$2b$10$5Tn8L/hzr4uAbhL9FX68KumVz/IKjmLu8DqiS408PqDLEkVGg.ARq",
+    "userType": "retailer",
+    "name": "Demo Retailer",
+    "mobile": "9876543211",
+    "businessName": "Green Mart",
+    "businessAddress": "123 Market Street, Chennai"
+  },
+  "consumer@demo.com-consumer": {
+    "email": "consumer@demo.com",
+    "password": "$2b$10$wLouHb2bu16HWxuYWdDVSOyMdXPsGGyioK0kExRQHMb56/BZ21/5O",
+    "userType": "consumer",
+    "name": "Demo Consumer",
+    "mobile": "9876543212",
+    "address": "456 Main Road, Madurai"
+  },
+  "1@gmail.com-farmer": {
+    "id": "farmer-1767604581369",
+    "name": "A",
+    "email": "1@gmail.com",
+    "mobile": "9876543210",
+    "password": "$2b$10$hCSo.DEeJkIkMmFBDLJNVOfnQv7eQyZf/oFYRSEj0dD04ajhvY622",
+    "userType": "farmer",
+    "createdAt": "2026-01-05T09:16:21.369Z",
+    "aadhaar": "123456789012",
+    "district": "Chennai",
+    "landSize": 1.5,
+    "farmerType": "Marginal"
+  }
+}
